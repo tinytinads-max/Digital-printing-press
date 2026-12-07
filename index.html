@@ -38,15 +38,16 @@ header{
     position:fixed;
     top:0;left:0;
     z-index:1000;
-    background:rgba(48,52,58,.97);
+    background: rgb(247 171 49);
     backdrop-filter:blur(15px);
     border-bottom:1px solid #ffffff15;
 }
 
 .navbar{
     max-width:1250px;
+    height:84px;
     margin:auto;
-    padding:19px 30px;
+    padding:0 30px;
     display:flex;
     justify-content:space-between;
     align-items:center;
@@ -620,7 +621,7 @@ footer{
 }
 
 @media(max-width:767px){
-    .navbar{padding:17px 20px}
+    .navbar{height:70px;padding:0 20px}
     .menu-toggle{display:block}
 
     .nav-links{
@@ -675,6 +676,27 @@ footer{
 @media(max-width:400px){
     .why-grid{grid-template-columns:1fr}
 }
+.nav-logo {
+    width: 85px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+}
+
+@media(max-width:767px) {
+    .nav-logo {
+        width: 72px;
+        height: 58px;
+        max-height: 58px;
+        object-fit: contain;
+    }
+
+    .navbar {
+        height: 70px;
+        padding: 0 20px;
+        align-items: center;
+    }
+}
 </style>
 </head>
 
@@ -682,7 +704,9 @@ footer{
 
 <header>
 <nav class="navbar">
-    <div class="logo">PRINT<span>ORA.</span></div>
+    <img src="./images/275809242_2050107521817657_6854010519484666719_n.jpg.jpeg" alt="Printora Logo" class="nav-logo">
+
+    </div>
 
     <div class="menu-toggle" onclick="toggleMenu()">
         <i class="fas fa-bars"></i>
